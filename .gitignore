@@ -1,0 +1,27 @@
+# Downloaded Mojang artifacts and extracted libraries
+.cache/
+*.jar
+
+# Build and benchmark output
+build/
+out/
+logs/
+*.class
+*.jfr
+__pycache__/
+*.py[cod]
+
+# Generated Minecraft worlds and region files
+world/
+world_*/
+validation-worlds/
+*.mca
+*.mcr
+level.dat
+session.lock
+
+# IDE / OS noise
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
