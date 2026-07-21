@@ -23,6 +23,8 @@ There is **no assurance that Codex can derive a correct or fast filter for a new
 
 The included “official-JAR local” checkers are partial local models, not complete saved worlds. Their omissions can include structures, earlier features, blending, and real chunk-loading order. The code is version-specific, uses some private implementation details, and may break in another release. Performance and accuracy measurements apply only to the documented hardware, inputs, windows, thresholds, and reference models.
 
+First and foremost, this repository is the author's personal archive of code and research; making it public also gives other Codex sessions some context to reuse. It is not organized as a beginner-friendly tutorial or a ready-to-use software package. Directory structure and terminology may be inconsistent, and duplicate notes, temporary tools, and failed approaches may remain on purpose. **If you are reading without Codex, going through the repository from beginning to end is probably not the best experience. A better approach is to let Codex inspect it and ask for the material relevant to a specific question.**
+
 Even within the two studied examples, the result is mixed: the lava-lake filter met its throughput target under its stated model, while the fast ice-spike model missed roughly half of the positives in the measured local-reference sample.
 
 ## What the repository records
