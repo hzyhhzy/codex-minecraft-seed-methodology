@@ -62,4 +62,4 @@ CUDA 实验可以把纯放置随机数判断做到非常快，但这部分只占
 
 Codex 的主要入口是 [AGENTS.md](AGENTS.md) 和 [Start Here](docs/codex/START_HERE.md)。所有生成机制、实现细节、编译运行方法、实验协议和复现命令都放在两个案例及 [Codex 研究文档](docs/codex/) 中，不再堆在主 README 里。
 
-这个草案不会包含 Minecraft 二进制、生成世界、缓存或构建产物。来源与文件政策见 [NOTICE.md](NOTICE.md)。
+仓库原创代码和文档采用 [MIT License](LICENSE)。仓库不包含 Minecraft 二进制、生成世界、缓存或构建产物；来源与文件政策见 [NOTICE.md](NOTICE.md)。

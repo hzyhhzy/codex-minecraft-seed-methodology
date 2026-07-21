@@ -12,5 +12,4 @@ The repository intentionally does not contain:
 
 `scripts/setup_minecraft.py` downloads one version-pinned official server bundle from Mojang's distribution host and verifies its hashes before local use. Users remain responsible for complying with Minecraft's EULA and the licenses of downloaded dependencies.
 
-The source repository currently has no license grant. Before publishing it as a reusable GitHub project, select a license appropriate for the independently written files and review all copied code provenance.
-
+The repository-authored source code and documentation are available under the MIT License; see `LICENSE`. That license applies only to rights held by the repository copyright holder. It does not grant rights to Minecraft binaries, libraries, mappings, decompiled source, generated game data, trademarks, or other third-party material.

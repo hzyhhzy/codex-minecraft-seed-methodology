@@ -62,4 +62,4 @@ The repository gives another Codex session:
 
 The main entry points for Codex are [AGENTS.md](AGENTS.md) and [Start Here](docs/codex/START_HERE.md). All mechanisms, implementation details, build instructions, experiment protocols, and reproduction commands live in the case studies and the [Codex research documents](docs/codex/).
 
-This draft intentionally excludes Minecraft binaries, generated worlds, caches, and build products. See [NOTICE.md](NOTICE.md) for provenance and artifact policy.
+Repository-authored code and documentation are available under the [MIT License](LICENSE). Minecraft binaries, generated worlds, caches, and build products are excluded; see [NOTICE.md](NOTICE.md) for provenance and artifact policy.
