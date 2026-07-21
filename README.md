@@ -2,17 +2,32 @@
 
 > **[中文 / Chinese](README.zh-CN.md)**
 
-## Just give this repository to Codex
+## Give this repository to Codex as a starting point
 
-> **Open this folder with Codex and tell it what Minecraft seed condition you want to investigate. It can read the methodology, world-generation notes, testing rules, performance lessons, and worked examples in this repository before starting.**
+> **Open this folder with Codex and tell it what Minecraft seed condition you want to investigate. It can use the notes and examples here as starting context—but this repository is not a universal seed-solving system, and it does not guarantee that Codex can solve the new problem.**
 
 > **This document was also written by Codex. The human “author” has not reviewed it closely; they only know that Codex got the job done.**
 
-This repository teaches Codex how to research new Minecraft Java seed-filtering problems. It is not merely a finished lava-lake finder or ice-spike finder. Its main product is a reusable way to turn an unfamiliar world-generation question into a fast, testable, honestly described filter.
+This repository records how Codex approached two Minecraft Java seed-filtering investigations. It preserves the useful parts of that work so a later Codex session does not have to begin entirely from memory. It is a research record and a collection of techniques, not a proven general solution for arbitrary seed conditions.
 
-## What this repository does
+## Scope and limitations
 
-It gives Codex a durable research framework for answering questions such as:
+At present, this repository has only been exercised on two Java Edition 26.2 examples:
+
+- surface lava lakes in a fixed area around `(0,0)`;
+- unusually tall ice spikes near supplied coordinates.
+
+No other feature categories have been seriously tested. In particular, the repository has not established that the same approach works for structures and loot, mobs, caves or ore distributions, final spawn selection, Bedrock Edition, modded worlds, custom data packs, other Minecraft releases, or searches that require exact agreement with every possible complete-world generation history.
+
+There is **no assurance that Codex can derive a correct or fast filter for a new request**. Some tasks may require much more reverse engineering, a large independent implementation of world generation, prohibitively slow full-world validation, or information that cannot be reconstructed from a seed and coordinates alone.
+
+The included “official-JAR local” checkers are partial local models, not complete saved worlds. Their omissions can include structures, earlier features, blending, and real chunk-loading order. The code is version-specific, uses some private implementation details, and may break in another release. Performance and accuracy measurements apply only to the documented hardware, inputs, windows, thresholds, and reference models.
+
+Even within the two studied examples, the result is mixed: the lava-lake filter met its throughput target under its stated model, while the fast ice-spike model missed roughly half of the positives in the measured local-reference sample.
+
+## What the repository records
+
+The documents and examples explore questions such as:
 
 - Which seeds can produce a particular feature near a supplied point?
 - Which parts can be rejected using only random-number or climate rules?
@@ -20,7 +35,7 @@ It gives Codex a durable research framework for answering questions such as:
 - How can a fast approximation be compared with a stronger reference without hiding missed matches?
 - Will more CPU threads or a GPU improve the complete pipeline, rather than only an attractive microbenchmark?
 
-The repository records how to recover version-specific generation rules, separate different levels of evidence, design layered filters, preserve useful candidate metadata, test false positives and false negatives, and report performance in a form that remains meaningful to the next researcher.
+They record one approach to recovering version-specific generation rules, separating levels of evidence, designing layered filters, preserving useful candidate metadata, testing false positives and false negatives, and reporting performance. These are suggestions backed by two case studies, not guarantees of generality.
 
 ## What has been completed
 
@@ -48,9 +63,9 @@ The repository also preserves an unresolved evidence conflict: one coordinate pr
 
 [Read the ice-spike case study](examples/ice-spike-height/README.md)
 
-## What Codex learns from it
+## What another Codex can reuse
 
-The repository gives another Codex session:
+Subject to the limitations above, another Codex session can use:
 
 - an operating policy for version pinning, terminology, evidence, and user authorization;
 - a practical model of Java world generation and feature placement;
@@ -58,7 +73,7 @@ The repository gives another Codex session:
 - a playbook for layered filters, window sizing, neighboring writes, and retained candidate information;
 - detailed testing rules for regressions, confusion matrices, recall sampling, saved-world evidence, and benchmark fairness;
 - performance guidance for batching, threading, cost models, Amdahl's law, and GPU decisions;
-- two sets of readable source code and measurements showing both a successful fast filter and a fast filter with serious measured misses.
+- two sets of readable source code and measurements showing one filter that met its stated throughput target and another fast filter with serious measured misses.
 
 The main entry points for Codex are [AGENTS.md](AGENTS.md) and [Start Here](docs/codex/START_HERE.md). All mechanisms, implementation details, build instructions, experiment protocols, and reproduction commands live in the case studies and the [Codex research documents](docs/codex/).
 
