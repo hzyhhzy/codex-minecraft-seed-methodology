@@ -232,7 +232,7 @@ This case also warns against validating a filter only on its own positive
 outputs. An isolated model can be internally deterministic and still answer the
 wrong world-generation question.
 
-### The `known52` case and an unresolved evidence conflict
+### The confirmed `known52` case
 
 The retained local-reference regression is:
 
@@ -245,18 +245,21 @@ local-reference baseY=252, topY=303, height=52
 
 The standalone RNG trace agrees on source, attempt, X/Z, and nominal height.
 Both the SURFACE-only and SURFACE+CARVERS local-JAR models have produced the
-`252..303` result. This makes it a useful regression for those two layers.
+`252..303` result. The user has additionally verified the spike in a fully
+generated vanilla world. Its supporting snow block is at Y=252 and its highest
+packed-ice block is at Y=303, so its inclusive body height is 52 blocks. The
+top face, and the usual player-standing coordinate convention, is Y=304.
 
-It is **not** retained as proof of a height-52 spike in a complete vanilla
-world. A user inspection of a fully generated world at that location reported
-that the visible ice spike topped out around Y=86. Those two observations are
-an evidence-level conflict, not permission to relabel the local result as
-ground truth. Possible omitted world state includes preceding features,
-structures, and actual chunk-load order; this artifact does not choose a cause
-without a separately archived and block-scanned save.
+An earlier version of this document incorrectly associated a reported Y=86
+observation with `known52`. Y=86 belongs to the separate seed-3829 regression
+described immediately above: it is the top block of the earlier neighboring
+23-block spike that prevents the isolated false candidate. It has no bearing
+on seed `98765432158571307`.
 
-Until that full-save reproduction is independently audited, use `known52` to
-test local-model stability only. Do not publish it as a confirmed vanilla 52.
+The local command remains a partial replay rather than a general complete-world
+verifier. In this particular case, however, its result agrees with the separate
+complete-world inspection, so `known52` is retained as a confirmed vanilla
+52-block spike and as a regression at every model layer.
 
 ## The three speed regimes
 
@@ -571,8 +574,8 @@ Check standalone RNG against the official classes:
 ```
 
 Exercise the local `known52` regression. This command is expected to print the
-local-reference `baseY=252 topY=303 height=52`; it is not a complete-world
-confirmation:
+local-reference `baseY=252 topY=303 height=52`. The command itself is only a
+local replay, but its result matches the separately verified complete world:
 
 ```powershell
 & java -Xms1g -Xmx6g -cp $ReferenceCp mcseed.LocalChunkSpikeVerifier `

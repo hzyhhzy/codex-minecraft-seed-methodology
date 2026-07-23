@@ -1,0 +1,7 @@
+# Fixed thresholds, no top-N. Sample totals are cumulative prefixes.
+phase octave=-15 model=builtin-progressive-n08ge20
+phase octave=-14 model=builtin-progressive-n08ge20
+phase octave=-13 model=builtin-progressive-n08ge20
+sample total=12500 predicates=n08>=26
+sample total=50000 predicates=n09>=15
+sample total=250000 predicates=n10>=10

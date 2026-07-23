@@ -145,7 +145,7 @@ World spawn is not necessarily `(0,0)` and “spawn” can refer to different in
 
 ## What the shared local pipeline does and does not do
 
-`shared/java/mcseed/LocalChunkPipeline.java` loads the Java 26.2 registries and produces local chunks through biome, noise, surface, and optional carver stages. It supports both examples' stronger reference paths.
+`shared/java/mcseed/LocalChunkPipeline.java` loads the Java 26.2 registries and produces local chunks through biome, noise, surface, and optional carver stages. It supports the stronger reference paths used by the local-area examples. The highest-natural-terrain case adds a more specialized official-JAR verifier and ordered `SpikeFeature` replay after its lossy GPU search.
 
 Unless an example explicitly extends it, it omits at least:
 
@@ -156,4 +156,3 @@ Unless an example explicitly extends it, it omits at least:
 - final region serialization and post-generation inspection.
 
 Consequently “official-JAR local reference” means that official implementation code is used for the named stages. It does not mean “bit-for-bit final vanilla world.”
-

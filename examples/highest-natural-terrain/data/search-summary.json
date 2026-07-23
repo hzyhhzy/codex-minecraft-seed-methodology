@@ -1,0 +1,48 @@
+{
+  "minecraft_edition": "Java Edition",
+  "minecraft_version": "26.2",
+  "height_convention": {
+    "technical_field": "topY is the Y coordinate of the highest occupied packed-ice block",
+    "displayed_height_formula": "topY + 1"
+  },
+  "verified_results": {
+    "count": 23,
+    "baseY": 253,
+    "topY": 304,
+    "displayed_height": 305,
+    "spike_body_height": 52,
+    "attempt": 1,
+    "required_states": [
+      "PRELIMINARY_PASSED",
+      "VERIFIED_EXACT"
+    ],
+    "csv": "verified-topY304.csv",
+    "csv_sha256": "c12899619abfb0906e87ec730ee79b92f2a0e71aadf2686f518831c262957497"
+  },
+  "frozen_ledger_audit": {
+    "raw_seed_evaluations": 8698500000,
+    "distinct_seed_values": 8667500000,
+    "intentional_re_evaluations": 31000000,
+    "raw_evaluations_per_verified_result": 378195652.17391306,
+    "distinct_values_per_verified_result": 376847826.0869565,
+    "warning": "Observed yield of a changing lossy pipeline; not an unbiased random-seed probability."
+  },
+  "final_two_gpu_stage_timing": {
+    "hardware": "2 x RTX 4090D",
+    "batch_size_per_lane": 5000000,
+    "lane0_seconds": {
+      "front": 8.034,
+      "refine": 30.757,
+      "h52_r48": 14.074,
+      "sum": 52.865
+    },
+    "lane1_seconds": {
+      "front": 8.049,
+      "refine": 31.486,
+      "h52_r48": 14.327,
+      "sum": 53.862
+    },
+    "approximate_combined_stage_time_seeds_per_second": 187000,
+    "warning": "Sum of recorded production stage times, not a strict end-to-end wall-clock benchmark."
+  }
+}

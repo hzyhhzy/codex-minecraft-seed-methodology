@@ -176,6 +176,15 @@ def build_official(javac: Path, cache: Path) -> None:
         REPO_ROOT / "examples" / "surface-lava-lake" / "src" / "reference" / "java",
         REPO_ROOT / "examples" / "ice-spike-height" / "src" / "standalone" / "java",
         REPO_ROOT / "examples" / "ice-spike-height" / "src" / "reference" / "java",
+        REPO_ROOT / "examples" / "highest-natural-terrain" / "src" / "reference" / "java",
+        REPO_ROOT
+        / "examples"
+        / "highest-natural-terrain"
+        / "src"
+        / "research-snapshot"
+        / "src"
+        / "main"
+        / "java",
     ]
     sources: list[str] = []
     for source_root in source_roots:

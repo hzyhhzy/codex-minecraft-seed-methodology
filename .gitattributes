@@ -1,0 +1,3 @@
+# Preserve reproducible hashes and POSIX scripts in the archived research case.
+examples/highest-natural-terrain/** text eol=lf
+examples/highest-natural-terrain/figures/*.png binary

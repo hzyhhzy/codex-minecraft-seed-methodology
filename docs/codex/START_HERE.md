@@ -98,12 +98,25 @@ A stable example should contain:
 
 ```text
 examples/<case>/
-  README.md              predicate, mechanism, evidence, limits, commands
+  README.md              conclusions, predicate, evidence, and limits
+  README.zh-CN.md        translated conclusions when the case is bilingual
+  ALGORITHM_AND_USAGE.*  mechanisms, commands, formats, and benchmarks
+  THEORY.*               derivations when theory materially drives the filter
   src/...                smallest readable implementations and regressions
   scripts/ or data/      only if case-specific
 ```
 
 Update the root README only with results that remain meaningful outside a transient experiment. Never commit downloaded game files or generated worlds.
+
+The three current examples have deliberately different lessons. Start with
+[`highest-natural-terrain`](../../examples/highest-natural-terrain/README.md)
+for a large, deliberately lossy GPU record search with exact positive
+verification; use
+[`surface-lava-lake`](../../examples/surface-lava-lake/README.md) for a
+throughput-oriented local predicate; and use
+[`ice-spike-height`](../../examples/ice-spike-height/README.md) for a direct
+demonstration of why a fast approximation needs an independently selected
+recall test.
 
 ## Completion checklist
 
@@ -118,4 +131,3 @@ Update the root README only with results that remain meaningful outside a transi
 - [ ] Threaded outputs equal the single-thread output.
 - [ ] GPU work, if proposed, targets a measured dominant cost.
 - [ ] No client/server was launched without explicit user authorization.
-
