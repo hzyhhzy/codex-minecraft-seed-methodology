@@ -54,8 +54,10 @@ src/
 
 这里不保存 Minecraft JAR、Mojang 依赖库、生成世界、CUDA 二进制或构建产物。
 收录的源码没有第三方版权头，是为本研究独立编写的。别人提供但来源和许可未知的
-`old program.c`，以及 MinecraftAtHome/COMMISSION 的源码都没有收入仓库。
-最终主线也没有使用可选的 Cubiomes 派生气候代理，因此这里没有复制它。
+`old program.c` 没有收入仓库。搜索设计参考了
+[MinecraftAtHome/COMMISSION](https://github.com/MinecraftAtHome/COMMISSION)
+中的一些思路，但没有复制该仓库的源码。最终主线也没有使用可选的 Cubiomes
+派生气候代理，因此这里没有复制它。
 
 另见仓库的 [NOTICE](../../../NOTICE.md) 与
 [MIT License](../../../LICENSE)。

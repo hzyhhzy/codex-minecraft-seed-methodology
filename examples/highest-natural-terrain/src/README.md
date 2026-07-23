@@ -60,9 +60,12 @@ and the shared official-JAR local pipeline rather than duplicating them.
 No Minecraft JAR, Mojang library, generated world, compiled CUDA binary, or
 build output is stored here. The included source has no third-party copyright
 header and was written for this research. The unknown-license `old program.c`
-received from another person and source from MinecraftAtHome/COMMISSION are
-not included. The final pipeline did not require the optional Cubiomes-derived
-climate proxy, so that file is omitted as well.
+received from another person is not included. The search design drew on ideas
+from
+[MinecraftAtHome/COMMISSION](https://github.com/MinecraftAtHome/COMMISSION),
+but no source from that repository is copied here. The final pipeline did not
+require the optional Cubiomes-derived climate proxy, so that file is omitted
+as well.
 
 See the repository [NOTICE](../../../NOTICE.md) and
 [MIT License](../../../LICENSE).

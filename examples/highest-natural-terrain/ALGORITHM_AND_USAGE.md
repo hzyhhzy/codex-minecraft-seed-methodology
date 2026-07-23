@@ -38,8 +38,8 @@ search anywhere inside the world border
 ```
 
 Thus a retained technical result with `baseY=253`, `topY=304`, and body
-height 52 is called **height 305** in human-facing prose. The earlier
-`topY=303` record is called height 304.
+height 52 is called **height 305**. The earlier `topY=303` record is called
+height 304.
 
 The production system was allowed to miss seeds and coordinates. Its objective
 was verified height-305 discoveries per hour, not exhaustive recall.

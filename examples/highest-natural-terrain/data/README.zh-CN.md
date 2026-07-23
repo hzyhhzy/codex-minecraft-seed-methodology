@@ -3,7 +3,7 @@
 > **[English](README.md)**
 
 - [`verified-topY304.csv`](verified-topY304.csv) 保存 23 条精确阳性结果。
-  `topY=304` 是方块坐标；面向人的文档称为高 305。
+  `topY=304` 是方块坐标，对应高 305。
 - [`search-summary.json`](search-summary.json) 以便于程序读取的形式保存经过
   审计的搜索量和最终阶段耗时。
 - [`base3d-dense-tail-summary.csv`](base3d-dense-tail-summary.csv) 是估计

@@ -27,12 +27,19 @@ locate and explain the relevant material than to read the repository linearly.
 ### Highest natural terrain: 23 height-305 ice spikes
 
 The largest project searched the entire usable world for exceptionally high
-terrain carrying a maximum-height ice spike. Starting without prior expertise
-in Minecraft terrain noise, the project found its first **height-305** natural
-ice spike within 16 hours and ultimately found **23 distinct seeds** with the
-same height. Every published result has its highest packed-ice block at
-technical coordinate `Y=304`; this human-facing README calls that **height
-305**, because the block occupies the interval from Y=304 to Y=305.
+terrain carrying a maximum-height ice spike. At the outset, the author,
+[@hzyhhzy](https://github.com/hzyhhzy), had virtually no background in
+Minecraft terrain-noise algorithms. With Codex's help, a few brief but crucial
+pointers from [@M33Galaxy](https://github.com/M33Galaxy), and ideas from
+[MinecraftAtHome/COMMISSION](https://github.com/MinecraftAtHome/COMMISSION),
+the project found its first **height-305** natural ice spike just 16 hours
+after it began, measured from before any terrain research or code existed.
+The first production search used a rented RTX 5090. During the next 24 hours,
+the algorithm was further optimized, moved to two RTX 4090D GPUs, and expanded
+the verified set to **23 distinct seeds** at the same height. Every published
+result has its highest packed-ice block at technical coordinate `Y=304`;
+because that block occupies Y=304 through Y=305, the result is described here
+as **height 305**.
 
 The final search used two RTX 4090D GPUs and evaluated about **8.70 billion**
 raw seed inputs in the frozen ledgers. Its two-lane stage-time throughput was
@@ -40,9 +47,16 @@ about **187,000 raw seeds per second**. The filter deliberately allowed misses:
 the objective was records found per hour, not an exhaustive proof about each
 rejected seed.
 
-The work also derived a long-tail model for the next level. A height-306 ice
-spike is not proved impossible, but the necessary terrain-noise event appears
-so rare that the complete 64-bit seed space may contain no fully valid example.
+The available theory and early comparison data put a complete height-305
+result roughly **300–500 times** harder to find than height 304. Height 306
+lies much farther out in the tail: even its necessary `base3d` gate is about
+**30 trillion times** rarer than the height-305 gate in the most favorable
+phase model. The model expects only on the order of tens of seeds in the
+entire `2^64` space to clear that noise prerequisite, before climate, surface
+snow, a 52-block spike, and exact placement are considered. Height 305 may
+therefore already be the highest natural terrain that actually exists,
+although this remains a strong probabilistic conclusion rather than an
+exhaustive proof.
 
 [Read the highest-natural-terrain case study](examples/highest-natural-terrain/README.md)
 

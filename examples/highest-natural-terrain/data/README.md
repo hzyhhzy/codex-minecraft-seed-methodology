@@ -3,8 +3,7 @@
 > **[中文](README.zh-CN.md)**
 
 - [`verified-topY304.csv`](verified-topY304.csv) contains the 23 exact positive
-  results. `topY=304` is a block coordinate and is called height 305 in
-  human-facing text.
+  results. `topY=304` is a block coordinate and corresponds to height 305.
 - [`search-summary.json`](search-summary.json) records the audited search-volume
   and final stage-timing totals in a compact machine-readable form.
 - [`base3d-dense-tail-summary.csv`](base3d-dense-tail-summary.csv) contains the

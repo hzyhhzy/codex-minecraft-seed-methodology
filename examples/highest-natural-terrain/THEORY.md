@@ -22,7 +22,7 @@ baseY = Y coordinate of the natural snow block under the spike body
 H     = topY - baseY + 1
 ```
 
-Human-facing summaries use:
+Displayed height is defined as:
 
 ```text
 displayed height = topY + 1
